@@ -1,0 +1,74 @@
+/* Estilo mobile-first para o quiz */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Helvetica, sans-serif;
+  background-color: #c9a974;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#quiz-container {
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+  box-sizing: border-box;
+  background-color: #7a6546;
+  border-radius: 15px;
+  text-align: center;
+}
+
+#pergunta {
+  font-size: 1.2em;
+  margin-bottom: 10px;
+}
+
+#imagem-pergunta {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+#respostas {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.resposta {
+  background-color: #8c8c8c;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-family: Helvetica Bold, sans-serif;
+  cursor: pointer;
+  border: none;
+}
+
+.resposta.correta {
+  background-color: #63783D !important;
+}
+
+.resposta.errada {
+  background-color: #a20202 !important;
+}
+
+#mensagem {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+#proxima {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: #ffffff;
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
